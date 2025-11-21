@@ -9,7 +9,7 @@ video {
     right: 0;
     bottom: 0;
     min-height: 100%;
-    min-height: 100%;
+    min-width: 100%;
     width: auto;
     height: auto;
     z-index: -1;
@@ -42,4 +42,5 @@ video {
 .button:hover {
     color: rgb(189, 189, 189);
     background-color: #6f6c20;
+
 }
